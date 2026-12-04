@@ -90,6 +90,20 @@ zone map are committed. What is real and what is simulated is listed in [full re
 - The per-trip floor simplifies a standard enforced on weekly earnings, and the records combine several apps.
 - The dispatch simulator's wait tail is heavier than the real one (p90 10.3 vs 8.7 min).
 
+## Decisions I made
+
+- **Plant a known truth for driver acceptance.** Offer-level accept and decline decisions are not public,
+  so I simulated them on top of the 360M real trips with known pay sensitivities. Fitting on real data
+  alone would have left no way to check whether double ML or the randomized test got the answer right.
+- **Optimize for every plausible driver response, not the best guess.** The best-guess optimum earns +4.4%
+  but keeps the wait guardrail in only 5% of posterior draws, so I recommend the robust policy at +3.7%.
+- **Report the airport slip instead of tuning it away.** Scored against the truth, rider wait slips in two
+  airport segments. I kept the policy and made airports the first thing the rollout test watches.
+- **Roll out with 2-hour switchback blocks and a washout hour.** Shorter blocks would finish sooner, but
+  carry-over between blocks biases them; the design is sized on real block-to-block variation.
+- **What I would do differently:** refit the pay model on real logged offers, and widen the randomized pay
+  slice to ±30% so off-policy checks can judge more than 45% of the policy's pay changes.
+
 <details>
 <summary><b>Run it</b></summary>
 

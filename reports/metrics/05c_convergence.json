@@ -1,0 +1,85 @@
+{
+  "source": "real",
+  "months": [
+    "2024-07",
+    "2024-08",
+    "2024-09",
+    "2024-10",
+    "2024-11",
+    "2024-12"
+  ],
+  "n_fit": 40000,
+  "four_chain": {
+    "chains": 4,
+    "draws_per_chain": 1000,
+    "tune": 1000,
+    "max_rhat": 1.0047,
+    "max_rhat_parameter": "beta[Airports|pm_peak]",
+    "min_ess_bulk": 1520.1484,
+    "min_ess_tail": 1975.2985,
+    "divergences": 0,
+    "parameters_rhat_above_1.01": 0,
+    "parameters": 53,
+    "seconds": 372
+  },
+  "machine": "Linux-6.18.44-fc-v1252-x86_64-with-glibc2.39",
+  "two_chain": {
+    "max_rhat": 1.0047,
+    "min_ess_bulk": 753.9624,
+    "divergences": 0,
+    "seconds": 478
+  },
+  "hyper_shift": {
+    "mu_beta[Airports]": {
+      "two_chain_mean": 6.9526,
+      "four_chain_mean": 6.9506,
+      "shift_in_posterior_sd": -0.002667022269636842
+    },
+    "mu_beta[Commuter residential]": {
+      "two_chain_mean": 3.5433,
+      "four_chain_mean": 3.5373,
+      "shift_in_posterior_sd": -0.017482517482516852
+    },
+    "mu_beta[Core]": {
+      "two_chain_mean": 3.6363,
+      "four_chain_mean": 3.6322,
+      "shift_in_posterior_sd": -0.012565124118908278
+    },
+    "mu_beta[Long waits]": {
+      "two_chain_mean": 3.5368,
+      "four_chain_mean": 3.557,
+      "shift_in_posterior_sd": 0.022033158813263523
+    },
+    "sigma_beta": {
+      "two_chain_mean": 0.6431,
+      "four_chain_mean": 0.6434,
+      "shift_in_posterior_sd": 0.0012870012870011451
+    },
+    "mu_alpha[Airports]": {
+      "two_chain_mean": 0.0635,
+      "four_chain_mean": 0.069,
+      "shift_in_posterior_sd": 0.05606523955147813
+    },
+    "mu_alpha[Commuter residential]": {
+      "two_chain_mean": 0.9286,
+      "four_chain_mean": 0.9275,
+      "shift_in_posterior_sd": -0.014608233731739572
+    },
+    "mu_alpha[Core]": {
+      "two_chain_mean": 0.8676,
+      "four_chain_mean": 0.865,
+      "shift_in_posterior_sd": -0.03636363636363702
+    },
+    "mu_alpha[Long waits]": {
+      "two_chain_mean": 0.8041,
+      "four_chain_mean": 0.8021,
+      "shift_in_posterior_sd": -0.011554015020219537
+    },
+    "sigma_alpha": {
+      "two_chain_mean": 0.1508,
+      "four_chain_mean": 0.1511,
+      "shift_in_posterior_sd": 0.006263048016701931
+    }
+  },
+  "max_abs_shift_in_sd": 0.05606523955147813
+}
