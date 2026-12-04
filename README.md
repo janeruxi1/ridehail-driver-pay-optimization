@@ -6,6 +6,10 @@
 
 **[Decision memo](reports/decision_memo.md)** · **[Live demo](https://janeruxi1-ridehail-driver-pay-optimization.streamlit.app/)** · **[Full results](docs/results.md)** · **[Model card](reports/model_card.md)**
 
+> **Question:** What should a ride-hailing platform pay a driver for each trip?<br>
+> **Answer:** A robust pay policy adds **+3.7%** margin per request on held-out months; roll it out with a 4-week switchback test that watches airport waits first.<br>
+> **Why trust it:** 360 million real trips; every causal method is checked against a planted truth, and the policy is scored on held-out months and across plausible driver responses.
+
 What should a ride-hailing platform offer a driver for each trip? Pay too little and drivers decline, so
 riders wait and give up; pay too much and the margin disappears. Built end to end on **360,465,639 trips**
 of real New York City records (January 2024 – June 2025): a PySpark pipeline, SQL marketplace health, a
@@ -62,6 +66,12 @@ carry-over.*
 
 *Who gains and who pays, by pickup borough, held-out months. Where the extra pay goes is mapped by segment
 and trip difficulty in the [full results](docs/results.md).*
+
+## Live demo
+
+[![The live demo](reports/figures/00_demo_screenshot.png)](https://janeruxi1-ridehail-driver-pay-optimization.streamlit.app/)
+
+*A still of the [live demo](https://janeruxi1-ridehail-driver-pay-optimization.streamlit.app/). The app sleeps after a few idle days; if it does, click "Yes, get this app back up" and it is ready in about a minute.*
 
 ## Data
 
